@@ -8,7 +8,7 @@ redirect_from:
 
 {% include base_path %}
 
-![Pismis 24 Star Cluster]({{ base_path }}/images/starbirth.png){:width="100"}
+![Pismis 24 Star Cluster]({{ base_path }}/images/starbirth.png){:width="1000"}
 
 ---------
 
