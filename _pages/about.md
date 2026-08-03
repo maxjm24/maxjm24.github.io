@@ -20,10 +20,10 @@ As a member of the 2026 CIERA REU cohort, I worked with [Giles Novak](https://ci
 
 Publications List: None, yet.
 
-Example -- adding an image hosted locally:
+Optical portion of the LHR copy from 2025:
 
-![CIERA REU Logo]({{ base_path }}/images/logo_cierareu.png){:width="100"}
+![LHR]({{ base_path }}/images/LHR.png){:width="1000"}
 
-Example -- adding an image hosted remotely:
+Image of Rho Oph A from 2026:
 
-![PHAT Andromeda Mosaic](https://panoptes-uploads.zooniverse.org/production/project_attached_image/049c71e3-6a77-4476-b3aa-8daf3f6b7578.jpeg)
+![Rho Oph A]({{ base_path }}/images/rho_oph_a.png){:width="1000"}
