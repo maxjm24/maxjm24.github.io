@@ -19,6 +19,6 @@ Using Enhanced Cross-Correlation Maximization, we created and outlined a modifie
 
 I made and presented the following poster at the Adler Planetarium and CIERA:
 
-#![2007 M82 PNe Research Poster]({{ base_path }}/images/m82pne_poster.png)
+![2007 M82 PNe Research Poster]({{ base_path }}/images/m82pne_poster.pn)
 
-#Download: [PDF]({{ base_path }}/files/m82pne_poster.pdf)
+Download: [PDF]({{ base_path }}/files/m82pne_poster.pd)
