@@ -1,11 +1,13 @@
 ---
 permalink: /research/
-title: "CIERA REU Research"
+title: "Research"
 author_profile: true
 ---
 
 {% include toc %}
 {% include base_path %}
+
+# CIERA REU
 
 ## Introduction
 
@@ -22,4 +24,8 @@ I made and presented the following poster at the Adler Planetarium, CIERA, Carle
 ![2025 TolTEC Rho Oph A Research Poster]({{ base_path }}/images/Morris Maxwell Summer 2026 Poster.PNG)
 Download: [PDF]({{ base_path }}/files/Morris Maxwell Summer 2026 Poster.pdf)
 
-I will be presenting an iPoster at the 2027 AAS Conference.
+I will be presenting an iPoster on this project at the 2027 AAS Conference.
+
+# Carleton
+
+## Introduction
