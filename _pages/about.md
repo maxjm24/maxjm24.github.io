@@ -28,4 +28,4 @@ Image of Rho Oph A from 2026:
 
 Pending TolTEC Collaboration approval.
 
-<!![Rho Oph A]({{ base_path }}/images/rho_oph_a.png){:width="1000"}>
+<!-- ![Rho Oph A]({{ base_path }}/images/rho_oph_a.png){:width="1000"} -->
