@@ -19,7 +19,7 @@ Using Enhanced Cross-Correlation Maximization, we created and outlined a modifie
 
 I made and presented the following poster at the Adler Planetarium, CIERA, Carleton, and St. Olaf:
 
-![2025 TolTEC Rho Oph A Research Poster]({{ base_path }}/images/Morris Maxwell Summer 2026 Poster.png)
+![2025 TolTEC Rho Oph A Research Poster]({{ base_path }}/images/Morris Maxwell Summer 2026 Poster.PNG)
 Download: [PDF]({{ base_path }}/files/Morris Maxwell Summer 2026 Poster.pdf)
 
 I will be presenting an iPoster at the 2027 AAS Conference.
